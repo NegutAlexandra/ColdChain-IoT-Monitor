@@ -3,3 +3,6 @@
 .vscode/c_cpp_properties.json
 .vscode/launch.json
 .vscode/ipch
+include/secrets.h
+ColdChain_Backend/__pycache__/
+ColdChain_Backend/sensor_data.csv
